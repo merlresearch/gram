@@ -440,7 +440,7 @@ class GRAMOnPolicyRunner(OnPolicyRunner):
                             'collection_time']:.3f}s, learning {locs['learn_time']:.3f}s)\n"""
                 f"""{'Value function loss:':>{pad}} {locs["loss_stats"]['mean_value_loss']:.4f}\n"""
                 f"""{'Surrogate loss:':>{pad}} {locs["loss_stats"]['mean_surrogate_loss']:.4f}\n"""
-                f"""{'History loss:':>{pad}} {locs["loss_stats"].get('mean_history_loss',0.0):.4f}\n"""
+                f"""{'History loss:':>{pad}} {locs["loss_stats"].get('mean_history_loss', 0.0):.4f}\n"""
                 f"""{'Mean action noise std:':>{pad}} {mean_std.item():.2f}\n"""
                 f"""{'Mean reward:':>{pad}} {statistics.mean(locs['rewbuffer']):.2f}\n"""
                 f"""{'Mean episode length:':>{pad}} {statistics.mean(locs['lenbuffer']):.2f}\n"""
@@ -453,7 +453,7 @@ class GRAMOnPolicyRunner(OnPolicyRunner):
                             'collection_time']:.3f}s, learning {locs['learn_time']:.3f}s)\n"""
                 f"""{'Value function loss:':>{pad}} {locs["loss_stats"]['mean_value_loss']:.4f}\n"""
                 f"""{'Surrogate loss:':>{pad}} {locs["loss_stats"]['mean_surrogate_loss']:.4f}\n"""
-                f"""{'History loss:':>{pad}} {locs["loss_stats"].get('mean_history_loss',0.0):.4f}\n"""
+                f"""{'History loss:':>{pad}} {locs["loss_stats"].get('mean_history_loss', 0.0):.4f}\n"""
                 f"""{'Mean action noise std:':>{pad}} {mean_std.item():.2f}\n"""
             )
 

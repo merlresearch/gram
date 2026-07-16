@@ -13,12 +13,16 @@ GRAM is a deep RL framework that can generalize to both in-distribution (ID) and
 If you use this repository, please cite our paper:
 
 ```bibtex
-@misc{queeney_2025_gram,
-    title = {{GRAM}: Generalization in Deep {RL} with a Robust Adaptation Module},
-    author = {James Queeney and Xiaoyi Cai and Alexander Schperberg and Radu Corcodel and Mouhacine Benosman and Jonathan P. How},
-    howpublished = {{arXiv}:2412.04323},
-    year = {2025}
-}
+@ARTICLE{queeney_2026_gram,
+  author={Queeney, James and Cai, Xiaoyi and Schperberg, Alexander and Corcodel, Radu and Benosman, Mouhacine and How, Jonathan P.},
+  journal={IEEE Robotics and Automation Letters},
+  title={GRAM: Generalization in Deep RL with a Robust Adaptation Module},
+  year={2026},
+  volume={11},
+  number={2},
+  pages={2218-2225},
+  keywords={Training;Robots;Legged locomotion;History;Robustness;Dynamics;Uncertainty;Neural networks;Deep reinforcement learning;Context modeling;Reinforcement learning (RL);machine learning for robot control},
+  doi={10.1109/LRA.2025.3641155}}
 ```
 
 ## Setup
